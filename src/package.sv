@@ -25,9 +25,9 @@ package tb_pkg;
     `include "environment.sv"
     
     // Tests
-//    `include "test.sv"
+    `include "test.sv"
 
-    `include "basic_test.sv"
+/*    `include "basic_test.sv"
     `include "access_test.sv"
     `include "alignment_test.sv"
     `include "corrupt_test.sv"
@@ -36,6 +36,6 @@ package tb_pkg;
     `include "ready_delay_test.sv"
     `include "toggle_test.sv"
     `include "error_test.sv"
-
+*/
 
 endpackage : tb_pkg

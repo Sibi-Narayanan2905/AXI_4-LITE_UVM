@@ -98,3 +98,4 @@ bind axi4_lite_slave axi_lite_assertions #(
         .wr_state(wr_state),
         .rd_state(rd_state)
     );
+
